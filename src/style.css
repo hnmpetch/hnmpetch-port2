@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+
+/* color https://color.adobe.com/explore?q=Luxury&color-palette=8C0E03%2C0E1126%2C333740%2CABABAB%2C0D0D0D&color-palette-name=My+Color+Theme */
+
+/*
+* Primary oklch(0.2088 0.0114 18.1)
+* Secondary oklch(0.4183 0.1546 27.17)
+* Text oklch(0.9491 0 0)
+* Accent oklch(0.5939 0.1891 25.02)
+*/
+
+:root {
+  --primary: oklch(0.2088 0.0114 18.1);
+  --secondary: oklch(0.4183 0.1546 27.17);
+  --accent: oklch(0.5939 0.1891 25.02);
+  --text: oklch(0.9491 0 0);
+}
+
+@theme {
+  --color-primary: oklch(0.2088 0.0114 18.1);
+  --color-secondary: oklch(0.4183 0.1546 27.17);
+  --color-accent: oklch(0.5939 0.1891 25.02);
+  --color-text: oklch(0.9491 0 0);
+
+  --font-en: "JetBrains Mono", monospace;
+}
+
+body {
+  background-color: var(--primary);
+}
